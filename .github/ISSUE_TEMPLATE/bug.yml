@@ -1,0 +1,45 @@
+name: Bug
+description: Defecto — título, pasos, esperado, obtenido, entorno y evidencia.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        El título del Issue dice qué se rompió y dónde, en una sola línea. Debajo, un campo para cada parte del informe de bug.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos
+      description: Lista numerada, una acción por línea, desde el principio (inicio de sesión, «Restablecer mis datos»).
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Esperado
+      description: Qué debería pasar según el requisito, con el número del requisito (R…).
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Obtenido
+      description: "Qué mostró la tienda: textos e importes de la pantalla, tal cual."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Entorno
+      description: Navegador y su versión, sistema operativo, tamaño de la ventana, versión de la tienda (en el pie de página).
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidencia
+      description: Respuesta del servidor, texto del error o línea del registro, en un bloque de código para que el texto quede exactamente igual.
